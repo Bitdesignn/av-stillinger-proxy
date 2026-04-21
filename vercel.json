@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/stillinger", "destination": "/api/stillinger.js" }
+  ]
+}
